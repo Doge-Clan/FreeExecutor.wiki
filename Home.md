@@ -9,3 +9,6 @@ Welcome to the FreeExecutor wiki! FreeExecutor is a software that started as an 
 - WebWorkers/Threads @ `window.thread` (0.3+)
 - FreeExecutor State @ `window.fe` (0.3+)
 - FreeExecutor Package Manager **(WIP)** @ `window.fepkg` (0.3+)
+
+## Libnix (1.1+)
+Libnix is an API that enables various patches to be saved and loaded at runtime (before the `console` object is patched for textMode). These patches can be saved with the `savelibnix` command where you can execute scripts within the scope of FreeExecutor. A proper API adding apps will be added in a later version (by full 1.0 release).
