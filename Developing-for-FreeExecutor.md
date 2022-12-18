@@ -15,8 +15,11 @@ Versions 0.3 to 0.4-rc1 require usage of Libnix to save boot scripts using the `
 - Optimize to prevent boot time from lagging! This is because FreeExecutor loads the script whenever it loads! Having it become too slow will cause bad UX.
 - Be aware of your storage limits. Due to Libnix being developed without VFS support, it is very minimalistic and has the 5MB-ish localStorage limit most browsers impose.
 
+## Version 0.4-rc2
+Version 0.4-rc2 does not have any command based way to save patches. However, it could be loaded in via a developer who saves their function to VFS in the path `/boot/patches` with the file extension `.bpatch`
+
 ## Future Versions
-Future Versions will likely have a new service daemon (`systemd`-ish) included to boot various scripts and even give callbacks. However, it will be a bit until this is implemented (0.4/0.5/0.6). But other than that, please do not ask about future versions, just pull and test from the `develop` branch.
+Future Versions will likely have a new service daemon (`systemd`-ish) included to boot various scripts and even give callbacks. However, it will be a bit until this is implemented (0.5/0.6). But other than that, please do not ask about future versions, just pull and test from the `develop` branch.
 
 ## API Documentation
 Coming Soon(TM), just let all the big features be implemented first before documentation comes out.
